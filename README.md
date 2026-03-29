@@ -6,7 +6,7 @@ Ici, je centralise tous mes projets académiques et personnels réalisés dans l
 ## Contenu
 
 Chaque dossier correspond à un projet Python.  
-Vous y trouverez les scripts et programmes associés, certains pouvant interagir avec des bases de données ou traiter des données.
+Vous y trouverez la description du projet, les programmes et les fichiers associés.
 
 ## Utilisation
 
