@@ -1,11 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-Created on Sun Jan 25 13:25:52 2026
-
-@author: abasse_kaderbhai
-"""
-
 from tkinter import Tk, Button, Frame, Label, StringVar
 from math import *
 
