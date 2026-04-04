@@ -1,10 +1,10 @@
-# 🏰 Système de répartition — Maisons de Poudlard
+# Système de répartition — Maisons de Poudlard
 
 Un projet Python qui affecte des élèves dans l'une des quatre maisons de Poudlard à partir de leurs réponses à un questionnaire. Deux méthodes de répartition ont été développées et comparées à une classification de référence.
 
 ---
 
-## 📁 Structure du projet
+## Structure du projet
 
 ```
 .
@@ -23,7 +23,7 @@ Un projet Python qui affecte des élèves dans l'une des quatre maisons de Poudl
 
 ---
 
-## 🧩 Partie 1 — Méthode par score maximum (`methode_score.py`)
+## Partie 1 — Méthode par score maximum (`methode_score.py`)
 
 La première méthode affecte chaque élève à la maison correspondant à la question à laquelle il a donné le score le plus élevé. Chaque question est associée à une maison :
 
@@ -57,7 +57,7 @@ La méthode est comparée à la répartition de référence contenue dans `affec
 
 ---
 
-## 🔬 Partie 2 — Distance euclidienne & k-NN (`methode_distance.py`)
+## Partie 2 — Distance euclidienne & k-NN (`methode_distance.py`)
 
 La deuxième méthode utilise un questionnaire plus long (10 questions) et compare les réponses de chaque élève à des profils de référence via la distance euclidienne. Deux approches ont été implémentées.
 
@@ -102,7 +102,7 @@ Fonctions :
 
 ---
 
-## ⚖️ Comparaison des méthodes (`comparaison.ipynb`)
+## Comparaison des méthodes (`comparaison.ipynb`)
 
 Le notebook compare toutes les méthodes face à la répartition de référence du choixpeau et affiche le taux d'erreur de chacune :
 
@@ -114,7 +114,7 @@ Le notebook compare toutes les méthodes face à la répartition de référence 
 
 ---
 
-## ▶️ Utilisation
+## Utilisation
 
 ```bash
 # Lancer les tests unitaires
@@ -127,7 +127,7 @@ jupyter notebook comparaison_methodes.ipynb
 
 ---
 
-## 🛠️ Prérequis
+## Prérequis
 
 - Python 3.x
 - Bibliothèques standard uniquement (`math`, `json`, `random`)
