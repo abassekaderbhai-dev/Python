@@ -1,4 +1,4 @@
-from fonctions import *
+from methode_score import *
 
 
 reponses = ["Harry Potter", 10, 5, 8, 1, "Cedric Diggory", 6, 7, 9, 4, "Drago Malefoy", 1, 3, 2, 10]
@@ -67,6 +67,8 @@ test_nb_erreurs()
 
 a = lecture_reponses("questionnaire_premiere_annee.txt")
 b = repartition(a)
+c = lecture_reponses("affectation_premiere_annee.txt")
+affectation_premiere_annee = repartition(c)
 print(f"Le nombre d'erreurs est de {nb_erreurs(b, affectation_premiere_annee)}, soit {round((nb_erreurs(b, affectation_premiere_annee)/len(b)*100), 2)}% d'erreurs")
 
 #essai de la répartition de manière aléatoire
