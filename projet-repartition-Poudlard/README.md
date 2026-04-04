@@ -135,7 +135,7 @@ jupyter notebook comparaison_methodes.ipynb
 
 ---
 
-## 📌 Remarques
+## Remarques
 
 - Tous les scores sont des entiers entre 1 et 10
 - Les fichiers d'entrée suivent le format `nom:R1/R2/.../Rn` (un élève par ligne)
