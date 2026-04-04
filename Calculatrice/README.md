@@ -1,4 +1,4 @@
-# 🧮 Calculatrice Python — Tkinter
+# Calculatrice Python — Tkinter
 
 Une calculatrice graphique développée en Python avec la bibliothèque Tkinter. Ce projet a été réalisé pour mettre en pratique la conception d'interfaces graphiques et la gestion d'interactions utilisateur.
 
