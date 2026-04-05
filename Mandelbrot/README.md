@@ -1,4 +1,4 @@
-# Ensemble de Mandelbrot — Python
+# Ensemble de Mandelbrot
 
 Un projet Python explorant la génération et la visualisation de l'ensemble de Mandelbrot, construit entièrement depuis les bases mathématiques. Les nombres complexes y sont implémentés manuellement, sans utiliser le type natif de Python, et la fractale est générée pixel par pixel.
 
