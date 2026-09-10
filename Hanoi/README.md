@@ -25,7 +25,7 @@ Ce projet m'a aidé à comprendre la récursivité : décomposer un problème en
 Avec **Python 3 et Tkinter disponibles**, télécharge le dossier avec ses fichiers, puis ouvre un terminal dedans et lance :
 
 ```bash
-python hanoi-lancer.py
+python3 hanoi-lancer.py
 ```
 
 Le programme démarre avec **5 disques**. Pour changer ce nombre, modifie `nb_disques` dans `hanoi-lancer.py` en choisissant une valeur entre **1 et 8**. À la fin, clique dans la fenêtre pour la fermer.
