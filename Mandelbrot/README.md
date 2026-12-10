@@ -2,6 +2,9 @@
 
 Un projet Python explorant la génération et la visualisation de l'ensemble de Mandelbrot, construit entièrement depuis les bases mathématiques. Les nombres complexes y sont implémentés manuellement, sans utiliser le type natif de Python, et la fractale est générée pixel par pixel.
 
+L’ensemble de Mandelbrot est une figure mathématique fractale créée à partir de nombres complexes et d’une formule répétée plusieurs fois.
+Il forme des motifs complexes et colorés qui se répètent à différentes échelles, révélant une infinité de détails lorsqu’on zoome dessus.
+
 ---
 
 ## Structure du projet

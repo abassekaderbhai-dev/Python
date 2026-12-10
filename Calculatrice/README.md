@@ -1,64 +1,64 @@
 # Calculatrice Python — Tkinter
 
-Une calculatrice graphique développée en Python avec la bibliothèque Tkinter. Ce projet a été réalisé pour mettre en pratique la conception d'interfaces graphiques et la gestion d'interactions utilisateur.
+Une calculatrice graphique développée en Python avec la bibliothèque Tkinter. Ce projet m'a permis de découvrir la création d'interfaces graphiques et la gestion des interactions avec l'utilisateur.
 
 ---
 
-## Fonctionnalités actuelles
+## Fonctionnalités
 
 - Affichage dynamique de l'expression en cours de saisie
-- Quatre opérations de base : addition `+`, soustraction `-`, multiplication `x`, division `÷`
+- Les quatre opérations : addition, soustraction, multiplication et division
+- Calculs enchaînés avec respect des priorités opératoires
+- Gestion des parenthèses
 - Saisie des nombres décimaux
+- Touche `±` pour changer le signe d'un nombre
 - Touche `C` pour réinitialiser l'affichage
-- Touche `⌫` pour effacer le dernier caractère saisi
-- Résultat arrondi à 4 décimales pour les divisions
-
----
-
-## Améliorations prévues
-
-- **Opérations enchaînées** — permettre des calculs du type `3 + 5 x 2` sans passer par `=` entre chaque opération
-- **Parenthèses** — gérer les priorités avec `(` et `)`
-- **Design amélioré** — refonte visuelle de l'interface (couleurs, mise en page, responsive)
-
----
+- Touche `⌫` pour supprimer le dernier caractère
+- Résultats arrondis à 4 décimales
+- Gestion des erreurs, notamment la division par zéro
 
 ## Aperçu
 
+```text
+┌──────────────────────┐
+│                 3+5  │
+├────┬────┬────┬───────┤
+│ C  │ (  │ )  │  ⌫   │
+│ 7  │ 8  │ 9  │  ÷    │
+│ 4  │ 5  │ 6  │  x    │
+│ 1  │ 2  │ 3  │  -    │
+│ ±  │ 0  │ .  │  +    │
+│       =              │
+└──────────────────────┘
 ```
-┌─────────────────┐
-│            3+5  │   ← affichage
-├────┬────┬────┬──┤
-│ C  │ () │ ⌫ │ ÷ │
-│ 1  │ 2  │ 3  │ x │
-│ 4  │ 5  │ 6  │ - │
-│ 7  │ 8  │ 9  │ + │
-│ ±  │ 0  │ .  │ = │
-└────┴────┴────┴───┘
-```
-
----
 
 ## Lancer le projet
+
+Aucune installation supplémentaire n'est nécessaire si Python et Tkinter sont déjà installés.
 
 ```bash
 python calculatrice.py
 ```
 
-> Aucune installation supplémentaire n'est nécessaire, Tkinter est inclus dans Python.
+## Technologies utilisées
 
----
+- **Python 3.x** : fonctionnement de la calculatrice.
+- **Tkinter** : création de l'interface graphique.
 
-## Technologie utilisée
+## Ce que ce projet m'a permis de travailler
 
-- **Python 3.x**
-- **Tkinter** — interface graphique native Python
+- Création d'une fenêtre avec `Tk`, `Frame`, `Label` et `Button`.
+- Gestion des événements avec `command` et `lambda`.
+- Utilisation de fonctions et de conditions.
+- Manipulation de chaînes de caractères.
+- Utilisation de boucles `while` et `for`.
+- Organisation des éléments avec `.pack()` et `.grid()`.
+- Gestion des erreurs avec `try` et `except`.
+- Évaluation d'expressions mathématiques avec `eval()`.
 
----
+## Améliorations possibles
 
-## Ce que ce projet illustre
-
-- Création et organisation d'une fenêtre graphique avec `Tk`, `Frame`, `Label`, `Button`
-- Gestion des événements via des fonctions `command` et `lambda`
-- Manipulation de chaînes de caractères pour construire et évaluer des expressions
-- Mise en page en grille avec `.grid()`
+- Ajouter un historique des calculs.
+- Permettre l'utilisation du clavier pour saisir les opérations.
+- Ajouter des fonctions scientifiques (carré, racine carrée, pourcentage).
+- Améliorer encore l'affichage des résultats et des erreurs.
